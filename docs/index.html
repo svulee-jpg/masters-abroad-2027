@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<title>Saule's Master's Degree Roadmap</title>
+<title>Saule&#39;s Master&#39;s Degree Roadmap</title>
 <style>
 /* Layout idea: one long working document. Stepper on top, numbered sections, one filterable table, plain tables elsewhere. */
 :root {
@@ -481,6 +481,33 @@ html.vb-lock { overflow: hidden; }
 @media print { .vb-lb { display: none !important; } .vb-grid { column-count: 3; } }
 </style>
 <script>(function(){var d=document.documentElement,o=innerWidth>=1100;try{if(localStorage.getItem('sb')==='0')o=false}catch(e){}if(o)d.classList.add('nav-open')})();</script>
+<style id="mychoice-css">
+/* Вкладка «Мой выбор» */
+.mc-sum { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 0 0 16px; }
+.mc-tile { border: 1px solid var(--line); background: var(--surface); padding: 16px 18px; border-radius: 3px; }
+.mc-tile b { display: block; font-family: var(--font-display); font-weight: 500; font-size: 40px; line-height: 1; font-variant-numeric: tabular-nums; }
+.mc-tile span { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
+.mc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 14px; margin-top: 14px; }
+.mc-card { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 20px; min-width: 0; }
+.mc-card h3 { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.2; margin: 0 0 8px; }
+.mc-meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.mc-facts { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; }
+.mc-lbl { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.mc-prog { border: 1px solid var(--accent); background: var(--accent-soft); padding: 12px 14px; border-radius: 3px; margin-top: 8px; }
+.mc-prog h4 { margin: 0 0 6px; font-family: var(--font-display); font-weight: 500; font-size: 18px; line-height: 1.25; overflow-wrap: anywhere; }
+.mc-prog dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 8px 0 0; font-size: 13.5px; }
+.mc-prog dt { color: var(--muted); }
+.mc-prog dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.mc-prog .mc-note { margin: 8px 0 0; font-size: 13px; color: var(--accent); }
+.mc-prog a { font-size: 13px; }
+.mc-wait { border: 1px dashed var(--line); padding: 12px 14px; border-radius: 3px; margin-top: 8px; color: var(--muted); font-size: 14px; }
+details.mc-earlier { margin-top: 14px; }
+details.mc-earlier summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+.mc-old { border-top: 1px solid var(--line); padding: 9px 0; font-size: 13.5px; }
+.mc-old:first-of-type { margin-top: 8px; }
+.mc-old b { display: block; }
+.mc-old span { color: var(--muted); }
+</style>
 </head>
 <body>
 <a class="skip" href="#overview">К содержанию</a>
@@ -495,6 +522,9 @@ html.vb-lock { overflow: hidden; }
     <div class="sb-g"><p class="sb-gt">Начало</p>
       <a href="#next" data-k="дедлайны неделя"><i>·</i><span>Ближайшие шаги</span></a>
       <a href="#overview" data-k="содержание"><i>·</i><span>Обзор</span></a>
+    </div>
+    <div class="sb-g"><p class="sb-gt">Мой выбор</p>
+      <a href="#mychoice" data-k="мой выбор вузы специальности пять 5 queen mary liverpool uea heriot-watt royal holloway черновик под вопросом"><i>★</i><span>Мой выбор: 5 вузов</span></a>
     </div>
     <div class="sb-g"><p class="sb-gt">Основа</p>
       <a href="#profile" data-k="gpa профиль"><i>1</i><span>Исходные данные</span></a>
@@ -534,10 +564,10 @@ html.vb-lock { overflow: hidden; }
 <div class="sb-back" id="sb-back"></div>
 <nav class="topbar" aria-label="Основная навигация">
   <div class="tb-in">
-    <div class="tb-left"><a href="#timemap">Карта времени</a><a href="#directions">Великобритания</a><a href="#europe">Европа</a></div>
+    <div class="tb-left"><a href="#mychoice">Мой выбор</a><a href="#timemap">Карта времени</a><a href="#directions">Великобритания</a><a href="#europe">Европа</a></div>
     <a class="tb-brand" href="#top" aria-label="Saule, Master's 2027, наверх"><b>SAULE</b><span>MASTER'S · 2027</span></a>
     <div class="tb-right"><a href="#china">Китай</a><a href="#contests">Конкурсы</a><a class="tb-cta" href="#programs">Все программы</a></div>
-    <div class="tb-scroll"><a href="#timemap">Карта времени</a><a href="#directions">Великобритания</a><a href="#europe">Европа</a><a href="#china">Китай</a><a href="#contests">Конкурсы</a><a class="tb-cta" href="#programs">Программы</a></div>
+    <div class="tb-scroll"><a href="#mychoice">Мой выбор</a><a href="#timemap">Карта времени</a><a href="#directions">Великобритания</a><a href="#europe">Европа</a><a href="#china">Китай</a><a href="#contests">Конкурсы</a><a class="tb-cta" href="#programs">Программы</a></div>
   </div>
 </nav>
 
@@ -596,6 +626,7 @@ html.vb-lock { overflow: hidden; }
     </ol>
   </nav>
   <div class="grid" style="margin-top:14px">
+    <a class="card prio" href="#mychoice"><div class="big" style="font-size:22px">★ Мой выбор</div><div class="lbl">Пять вузов и специальности, которые ты рассматриваешь сейчас. Всё под вопросом, пополняется по твоим сообщениям</div></a>
     <a class="card prio" href="#directions"><div class="big" style="font-size:22px">1 · Великобритания</div><div class="lbl">Болашак. Вузы Russell Group и ещё несколько из списка. Основные программы: AI for Business, Management and AI, Business Analytics (код 1.1). Разделы 3–7</div></a>
     <a class="card prio" href="#europe"><div class="big" style="font-size:22px">2 · Европа</div><div class="lbl">Erasmus Mundus, грант ЕС: GLOCAL до 14 января, GLOBAL COOP до 27 января, NavigAIte EU в феврале. Раздел 8</div></a>
     <a class="card prio" href="#china"><div class="big" style="font-size:22px">3 · Китай</div><div class="lbl">Болашак: SJTU MIB и Tongji MGM; параллельно CGS и Shanghai Government Scholarship. Раздел 9</div></a>
@@ -603,6 +634,122 @@ html.vb-lock { overflow: hidden; }
     <a class="card prio" href="#programs"><div class="big" style="font-size:22px">Все программы</div><div class="lbl">Фильтры по региону, коду, шансу и сроку для программ из карты полных грантов. Раздел 11</div></a>
     <a class="card prio" href="#contests"><div class="big" style="font-size:22px">Конкурсы и хакатоны</div><div class="lbl">40 событий для портфолио, LinkedIn и Instagram. Ближайшие: Kiroween до 4 декабря, United Hacks V8 с 8 января. Раздел 12</div></a>
   </div>
+</section>
+
+<section id="mychoice">
+  <p class="kicker">Черновик · обновлено 24.11.2026, 17:31</p>
+  <h2>Мой выбор: 5 вузов и специальности</h2>
+  <p class="sec-note">Пять вузов, которые отмечены у тебя звёздочкой в таблице университетов, и специальности, которые ты рассматриваешь сейчас. Ты открываешь сайты вузов и присылаешь названия, они записываются сюда. Пока ничего не подтверждено: всё в статусе «под вопросом». Сюда попадают только программы, которые проходят по твоему GPA. Внутри каждого вуза сверху стоят те, что проходят без оговорок, и сначала гибриды с AI, потом чистый AI, потом бизнес.</p>
+  <div class="mc-sum" id="mc-sum"></div>
+  <div class="callout warn"><p><b>Как это пополняется.</b> Присылай название специальности или скриншот страницы программы. Она появится у своего вуза в блоке «Рассматриваю сейчас». Программы, которые были записаны раньше (22.11.2026), лежат в свёрнутом блоке у каждого вуза: их можно вернуть или убрать по твоему слову.</p></div>
+  <div class="mc-grid" id="mc-grid"></div>
+  <div class="pick">
+    <div class="tools"><button type="button" id="mc-copy">Скопировать список</button></div>
+    <output id="mc-status" aria-live="polite"></output>
+  </div>
+  <p class="sec-note" id="mc-types" style="margin-top:14px"></p>
+  <script>
+  (function () {
+    var GPA = "3.09";
+    var UNIS = [
+      { n: "Queen Mary University of London", s: "Queen Mary", rg: true, qs: "103", the: "=129",
+        gpa: "2:2 = 2.67 из 4.0 (2:1 = 3.33). У тебя " + GPA + ": проходит на 2:2 с запасом 0.42",
+        now: [
+          { n: "MSc Entrepreneurship and Innovation Management", t: "biz", code: "1.23 · 4.16", req: "2:2, любой предмет. IELTS 6.5, не ниже 6.0", fee: "£34 650 в год, депозит £2 000", dl: "на странице не найден", seen: "24.11, 16:58", url: "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/entrepreneurship-and-innovation-management-msc/" },
+          { n: "MSc International Marketing and Consumer Psychology", t: "biz", code: "название в перечне Болашака не проверено", req: "ещё не открыты", fee: "ещё не открыта", dl: "ещё не открыт", seen: "24.11, 17:00", note: "Новая программа, раньше в списке не было. На странице указана аккредитация CIM", url: "https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-marketing-and-consumer-psychology-msc/" }
+        ],
+        earlier: [
+          { n: "MSc Management", d: "коды 4.18 · 4.9, 2:2, IELTS 6.5, £36 950 в год" },
+          { n: "MSc International Marketing and Business Strategies", d: "код 4.18, 2:2, IELTS 6.5, £36 950 в год" }
+        ] },
+      { n: "University of Liverpool", s: "Liverpool", rg: true, qs: "139", the: "=154",
+        gpa: "Общий минимум магистратуры 2.9 из 4.0. У тебя " + GPA + ": проходит",
+        now: [
+          { n: "MSc AI for Digital Business", t: "hyb", code: "точного названия в перечне нет (рядом Digital Business and AI и AI for Business)", req: "2:2 британского вуза или эквивалент, любой предмет. Для Казахстана общий минимум магистратуры 2.9 из 4.0. IELTS 6.5, не ниже 6.0", fee: "£33 000 в год (2027/28)", dl: "на странице до 17 сентября 2027 при стране «Великобритания»; раньше для иностранных записано 23 августа 2027, поставить на странице Казахстан и сверить", seen: "24.11, 17:03", note: "12 месяцев очно или 24 месяца заочно, старт 27 сентября 2027", url: "https://www.liverpool.ac.uk/courses/ai-for-digital-business-msc" },
+          { n: "MSc Entrepreneurship and Innovation", t: "biz", code: "название есть в перечне (1.23 · 4.16 · 4.18 по записи для Sussex), сверить дословно", req: "ещё не открыты", fee: "ещё не открыта", dl: "на странице до 17 сентября 2027 при стране «Великобритания»; для Казахстана проверить", seen: "24.11, 17:03", note: "12 месяцев очно или 24 месяца заочно, старт 27 сентября 2027", url: "https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc" },
+          { n: "MSc Business Psychology and Strategic People Management", t: "biz", code: "название в перечне не проверено", req: "ещё не открыты", fee: "ещё не открыта", dl: "на странице до 17 сентября 2027 при стране «Великобритания»; для Казахстана проверить", seen: "24.11, 17:04", note: "Про психологию и управление людьми, не про AI. 12 месяцев очно или 24 месяца заочно, старт 27 сентября 2027", url: "https://www.liverpool.ac.uk/courses/business-psychology-and-strategic-people-management-msc" }
+        ],
+        earlier: [] },
+      { n: "University of East Anglia (UEA)", s: "UEA", rg: false, qs: "381", the: "301–325",
+        fit: "chk",
+        gpa: "Программы просят 2:2 в любом предмете. Балла для Казахстана на страницах нет",
+        now: [
+          { n: "MSc Artificial Intelligence", t: "ai", code: "название в перечне Болашака не проверено (искать под кодом 1.4)", req: "2:2 или эквивалент, любой предмет. Отдельных требований по математике нет, рекомендуют выучить базовый Python до приезда. Балла для Казахстана нет. IELTS 6.0, не ниже 5.5", fee: "£27 000 в год (2027/28)", dl: "на странице не указан; старт сентябрь 2027, 12 месяцев очно", seen: "24.11, 17:16", note: "Кафедра Computing Sciences. Чистый технический AI, но вход открыт для любого предмета", url: "https://www.uea.ac.uk/course/postgraduate/msc-artificial-intelligence" },
+          { n: "MSc Fintech, AI and Data Science", t: "hyb", code: "название в перечне Болашака не проверено (рядом Fintech Management, 1.23)", req: "2:2, любой предмет. Балла для Казахстана нет. IELTS 6.0, не ниже 5.5", fee: "£25 700 в год (2026/27, ставка 2027/28 на странице не показана)", dl: "на странице не указан; на странице стоит старт январь 2027, а в требованиях написано, что вход в январе каждый год: подтвердить, есть ли сентябрь 2027", seen: "24.11, 17:17", note: "Norwich Business School, 1 год очно. Финтех, AI и наука о данных вместе", url: "https://www.uea.ac.uk/course/postgraduate/msc-fintech-ai-and-data-science" },
+          { n: "MSc International Business and Innovation", t: "biz", code: "точного названия в перечне нет (есть International Business, коды 4.12 · 4.16 · 4.18)", req: "2:2, любой предмет. Балла для Казахстана нет. IELTS 6.0, не ниже 5.5", fee: "£25 700 в год (2026/27, ставка 2027/28 на странице не показана)", dl: "на странице не указан; старт январь 2027 и сентябрь 2027 указаны как доступные", seen: "24.11, 17:18", note: "Norwich Business School, 1 год очно. Не про AI", url: "https://www.uea.ac.uk/course/postgraduate/msc-international-business-and-innovation" },
+          { n: "MSc Digital Business and AI", t: "hyb", code: "название есть в перечне (коды 1.4 · 4.16 по спискам направлений), сверить дословно", req: "2:2, любой предмет. Балла для Казахстана нет. IELTS 6.0, не ниже 5.5", fee: "£25 700 в год (2026/27, ставка 2027/28 на странице не показана)", dl: "на странице не указан; старт январь 2027 и сентябрь 2027 указаны как доступные", seen: "24.11, 17:18", note: "Norwich Business School, 1 год очно. Гибрид цифрового бизнеса и AI", url: "https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai" },
+          { n: "MSc Applied AI and Business Analytics", t: "hyb", code: "название есть в перечне (код 1.4), сверить дословно", req: "2:2, любой предмет. Отдельных требований по математике и программированию нет. Балла для Казахстана нет. IELTS 6.0, не ниже 5.5", fee: "£25 700 в год (2026/27, ставка 2027/28 на странице не показана)", dl: "на странице не указан; указаны старт январь 2027 и сентябрь 2027, но в требованиях написано, что вход в январе каждый год: подтвердить сентябрь 2027", seen: "24.11, 17:21", note: "Norwich Business School, 1 год очно. Прикладной AI вместе с бизнес-аналитикой", url: "https://www.uea.ac.uk/course/postgraduate/msc-applied-ai-and-business-analytics" }
+        ],
+        earlier: [
+          { n: "MSc Sustainable Business Management", d: "коды 4.16 · 4.18, 2:2, IELTS 6.0, старт только в январе (проверить в ЦМП)", url: "https://www.uea.ac.uk/course/postgraduate/msc-sustainable-business-management" }
+        ] },
+      { n: "Heriot-Watt University", s: "Heriot-Watt", rg: false, qs: "325", the: "451–500",
+        gpa: "2:2 = 3.0 из 4.0 (2:1 = 3.4). У тебя " + GPA + ": запас 0.09",
+        now: [
+          { n: "MSc Artificial Intelligence", t: "ai", code: "название в перечне Болашака не проверено (искать под кодом 1.4)", req: "2:2 или эквивалент вне Великобритании. Вуз смотрит, понимаешь ли ты дизайн, цифровые навыки или вычисления и программирование; учтут и опыт, нужно резюме. Отдельных требований по математике и по Казахстану на странице нет", fee: "£27 080 в год при старте в сентябре 2027 (£26 296 при старте в январе 2027)", dl: "на странице не указан; старт в сентябре или январе, Эдинбург, 1 год", seen: "24.11, 17:07", note: "Чисто технический AI, без бизнес-части. IELTS на странице не указан, проверить в разделе Entry requirements у вуза", url: "https://www.hw.ac.uk/study/postgraduate/artificial-intelligence" },
+          { n: "MSc Business Strategy, Leadership and Change", t: "biz", code: "названия в перечне Болашака нет", req: "2:2 или эквивалент вне Великобритании, любой предмет, если есть следы эссе и критического мышления. IELTS на странице не указан", fee: "£25 704 в год при старте в сентябре 2027 (£24 952 при старте в январе 2027)", dl: "на странице не указан; старт в сентябре или январе, Эдинбург, 1 год", seen: "24.11, 17:05", url: "https://www.hw.ac.uk/study/postgraduate/business-strategy-leadership-change" }
+        ],
+        earlier: [
+          { n: "MSc International Business Management", d: "коды 4.16 · 4.18, 2:2, IELTS 6.0, £24 952 в год (ставка 2026/27)", url: "https://www.hw.ac.uk/study/postgraduate/international-business-management" }
+        ] },
+      { n: "Royal Holloway, University of London", s: "Royal Holloway", rg: false, qs: "=485", the: "401–450",
+        gpa: "2:2 = 2.67 из 4.0. У тебя " + GPA + ": запас 0.42",
+        now: [
+          { n: "MSc AI for Business", t: "hyb", code: "1.4", req: "2:2 или эквивалент, любой предмет. Для Казахстана на странице выбрано: бакалавр или специалист с 3.5 из 5, 75% или 2.67 из 4.33, или 2.67 из 4 в целом. IELTS 6.5, не ниже 6.0", fee: "£28 100 в год (2027/28)", dl: "подать до 27 июня 2027 (решение до 16 июля) или до 30 июля (решение до 13 августа); последний срок для иностранных 20 августа 2027", seen: "24.11, 17:13", note: "Школа бизнеса, 1 год очно. Главная ставка на AI вместе с бизнесом, консалтинговый проект в программе", url: "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/" },
+          { n: "MSc Artificial Intelligence", t: "ai", code: "название в перечне Болашака не проверено (искать под кодом 1.4)", fit: "chk", req: "2:2 или эквивалент по информатике, программной инженерии, AI и ML. Другие предметы с сильной математикой и программированием тоже рассматривают, нужны модули по математике и программированию. Для Казахстана отдельного балла на странице нет (общий ориентир GPA 2.6 не привязан к стране, уточнить у приёмной). IELTS 6.5, не ниже 5.5", fee: "£25 500 в год (2027/28)", dl: "подать до 27 июня 2027 (решение до 16 июля) или до 30 июля (решение до 13 августа); последний срок для иностранных 20 августа 2027", seen: "24.11, 17:14", note: "Кафедра информатики, 1 год очно, чистый технический AI. Главный риск: диплом AI Business не информатика, нужно показать вузу модули по математике и программированию, поэтому написать приёмной до подачи", url: "https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/artificial-intelligence/" }
+        ],
+        earlier: [
+          { n: "MSc Business Analytics", d: "код 1.1, 2:2, IELTS 6.5, £28 100 в год, подать до 20 августа 2027" }
+        ] }
+    ];
+    var TYPES = { ai: ["чистый AI", "good"], hyb: ["гибрид AI", "good"], ana: ["аналитика", "info"], biz: ["бизнес и менеджмент", "mute"] };
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+    function prog(p) {
+      var tp = TYPES[p.t] || TYPES.biz;
+      return '<div class="mc-prog"><h4>' + esc(p.n) + '</h4><div class="mc-meta"><span class="pill warn">под вопросом</span><span class="pill ' + tp[1] + '">' + esc(tp[0]) + '</span>' + fitPill(p) + '</div>' +
+        '<dl><dt>Код Болашака</dt><dd>' + esc(p.code) + '</dd><dt>Требования</dt><dd>' + esc(p.req) + '</dd><dt>Цена</dt><dd>' + esc(p.fee) + '</dd><dt>Срок подачи</dt><dd>' + esc(p.dl) + '</dd><dt>Записано</dt><dd>' + esc(p.seen) + '</dd></dl>' +
+        (p.note ? '<p class="mc-note">' + esc(p.note) + '</p>' : '') +
+        (p.url ? '<p class="mc-note"><a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer">Страница программы ↗</a></p>' : '') + '</div>';
+    }
+    function earlier(u) {
+      if (!u.earlier.length) return "";
+      return '<details class="mc-earlier"><summary>Записано раньше, 22.11.2026 (' + u.earlier.length + ')</summary>' + u.earlier.map(function (e) {
+        return '<div class="mc-old"><b>' + esc(e.n) + '</b><span>' + esc(e.d) + '</span>' + (e.url ? ' <a href="' + esc(e.url) + '" target="_blank" rel="noopener noreferrer">страница ↗</a>' : '') + '</div>';
+      }).join("") + '</details>';
+    }
+    var FIT = { ok: ["GPA проходит", "good"], chk: ["GPA проверить", "warn"], no: ["GPA не проходит", "warn"] };
+    function fitPill(p) { var f = FIT[p._f || "ok"]; return '<span class="pill ' + f[1] + '">' + f[0] + '</span>'; }
+    var FR = { ok: 0, chk: 1, no: 2 }, TR = { hyb: 0, ai: 1, ana: 2, biz: 3 }, fitOk = 0;
+    UNIS.forEach(function (u) {
+      u.now.forEach(function (p) { p._f = p.fit || u.fit || "ok"; if (p._f === "ok") fitOk++; });
+      u.now.sort(function (a, b) { return (FR[a._f] - FR[b._f]) || ((TR[a.t] || 0) - (TR[b.t] || 0)); });
+    });
+    var total = 0, empty = 0, cnt = { hyb: 0, ana: 0, biz: 0 };
+    UNIS.forEach(function (u) { total += u.now.length; if (!u.now.length) empty++; u.now.forEach(function (p) { cnt[p.t] = (cnt[p.t] || 0) + 1; }); });
+    document.getElementById("mc-sum").innerHTML =
+      '<div class="mc-tile"><b>' + UNIS.length + '</b><span>вузов в твоём выборе</span></div>' +
+      '<div class="mc-tile"><b>' + total + '</b><span>специальностей под вопросом</span></div>' +
+      '<div class="mc-tile"><b>' + fitOk + ' из ' + total + '</b><span>проходят по GPA 3.09 без оговорок</span></div>';
+    document.getElementById("mc-grid").innerHTML = UNIS.map(function (u) {
+      return '<article class="mc-card"><h3>' + esc(u.n) + '</h3><div class="mc-meta"><span class="pill ' + (u.rg ? "good" : "mute") + '">' + (u.rg ? "Russell Group" : "вне Russell Group") + '</span><span class="pill info">QS ' + esc(u.qs) + '</span><span class="pill info">THE ' + esc(u.the) + '</span></div>' +
+        '<p class="mc-facts">' + esc(u.gpa) + '</p><p class="mc-lbl">Рассматриваю сейчас</p>' +
+        (u.now.length ? u.now.map(prog).join("") : '<div class="mc-wait">Пока не выбрано. Жду от тебя название специальности.</div>') +
+        earlier(u) + '</article>';
+    }).join("");
+    document.getElementById("mc-types").textContent = total
+      ? "Из специальностей под вопросом: чистый AI — " + (cnt.ai || 0) + ", гибрид AI — " + cnt.hyb + ", аналитика — " + cnt.ana + ", бизнес и менеджмент — " + cnt.biz + ". Тип нужен, чтобы видеть, даёт ли выбор отдельный навык поверх бизнеса."
+      : "";
+    var out = document.getElementById("mc-status");
+    document.getElementById("mc-copy").addEventListener("click", function () {
+      var txt = "Мой выбор (под вопросом), 24.11.2026\n" + UNIS.map(function (u) {
+        return u.s + ": " + (u.now.length ? u.now.map(function (p) { return p.n; }).join("; ") : "пока не выбрано");
+      }).join("\n");
+      try {
+        navigator.clipboard.writeText(txt).then(function () { out.textContent = "Список скопирован."; }, function () { out.textContent = "Не удалось скопировать, выдели текст вручную."; });
+      } catch (e) { out.textContent = "Не удалось скопировать, выдели текст вручную."; }
+    });
+  })();
+  </script>
 </section>
 
 <section id="profile">
@@ -1253,7 +1400,7 @@ html.vb-lock { overflow: hidden; }
     <li>CSC через ЦМП: <a href="https://www.zakon.kz/obshestvo/6507244-kazakhstantsam-zhelayushchim-postupit-v-vuzy-kitaya-obyavili-o-prodlenii-sroka-priema-dokumentov.html">Zakon.kz, продление срока приёма</a>, <a href="https://bes.media/news/kazahstantsam-predlagayut-73-granta-na-obuchenie-v-vuzah-kitaya-42cdde/">bes.media, 73 гранта на 2026–2027</a></li>
     <li>Карта программ (раздел 11): «Карта полных грантов 2027» от 11.10.2026, сверена с данными от 22.11.2026; официальные страницы вузов и стипендий по ссылкам в таблице</li>
     <li>Конкурсы и хакатоны (раздел 12), проверено 23.11.2026: <a href="https://devpost.com/hackathons">Devpost</a> (Kiroween, United Hacks V8, DeveloperWeek), <a href="https://www.developerweek.com/NYC/hackathon/">DeveloperWeek</a>, Hack-Nation на Luma (luma.com/9j6zoc6n), <a href="https://www.hultprize.org">Hult Prize</a> (FAQ), Imagine Cup (FAQ и Official Rules, aka.ms/ImagineCup2027TCs), Rice Business Plan Competition, <a href="https://g.co/gsoc">Google Summer of Code</a></li>
-    <li>Репозиторий с полным планом: <a href="https://github.com/svulee-jpg/masters-abroad-2027" target="_blank" rel="noopener noreferrer">github.com/svulee-jpg/masters-abroad-2027</a></li>
+    <li>Репозиторий с полным планом: <a href="https://github.com/svulee-jpg/masters-abroad-2027" target="_blank" rel="noopener noreferrer">github.com/svulee-jpg/masters-abroad-2027</a> (приватный)</li>
   </ul>
 </footer>
 </div>
