@@ -28,7 +28,7 @@
 | [07-open-questions.md](07-open-questions.md) | Что проверить и у кого спросить |
 | [08-time-map.md](08-time-map.md) | Карта времени ноябрь 2026 – октябрь 2027 по дорожкам: подготовка, Великобритания, Европа, Китай, Болашак |
 | [09-my-shortlist.md](09-my-shortlist.md) | Программы, которые я выбираю на сайтах вузов (пока пусто; Imperial снят, архив в docs/) |
-| [10-five-universities.md](10-five-universities.md) | Пять вузов: 14 специальностей для выбора, коды Болашака, цены, сроки, Reach / Match / Safety (29.11.2026) |
+| [10-five-universities.md](10-five-universities.md) | Пять вузов: 10 специальностей для выбора, коды Болашака, цены, сроки, Reach / Match / Safety (29.11.2026) |
 | [11-my-choice.md](11-my-choice.md) | «Мой выбор»: пять вузов и специальности под вопросом (24.11.2026) |
 | [data/deadlines.csv](data/deadlines.csv) | Дедлайны в машиночитаемом виде |
 | [data/transcript.csv](data/transcript.csv) | Транскрипт AITU: 39 курсов, кредиты, оценки (22.11.2026) |

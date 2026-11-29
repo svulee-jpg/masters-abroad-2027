@@ -2,11 +2,11 @@
 
 Полный разбор с колонкой «Решение»: https://claude.ai/artifact/MLZ8WtnwvxkeBHupTUnqjK (доступен из моего аккаунта Claude).
 
-GPA 3.09. Выбор ещё не сделан: у всех программ статус «не решила». 29.11.2026 из списка убраны Heriot-Watt MSc Applied Data Science, Liverpool MSc AI for Digital Business, UEA MSc Applied AI and Business Analytics, UEA MSc Artificial Intelligence, Heriot-Watt MSc Artificial Intelligence и Royal Holloway MSc Artificial Intelligence, осталось 14 программ. Все программы очные, годовые.
+GPA 3.09. Выбор ещё не сделан: у всех программ статус «не решила». 29.11.2026 из списка убраны Heriot-Watt MSc Applied Data Science, Liverpool MSc AI for Digital Business, UEA MSc Applied AI and Business Analytics, UEA MSc Artificial Intelligence, Heriot-Watt MSc Artificial Intelligence и Royal Holloway MSc Artificial Intelligence. Позже в тот же день убраны программы, чьего названия нет в перечне Болашака: QMUL Marketing and Digital Analytics, QMUL International Marketing and Consumer Psychology, Heriot-Watt Business Analytics and Consultancy и Heriot-Watt Business Strategy, Leadership and Change. Осталось 10 программ. Все программы очные, годовые.
 
-«Нет» в колонке кода значит, что точного названия нет в перечне специальностей Болашака 2026 года (редакция от 16.10.2026). Под Болашак такие программы не подойдут.
+У всех десяти название дословно есть в перечне специальностей Болашака 2026 года (редакция от 16.10.2026).
 
-Позже 29.11 коды и цены восьми программ, выбранных «сейчас», перепроверены, добавлен порядок подачи внутри вуза: [11-my-choice.md](11-my-choice.md).
+Позже 29.11 коды и цены программ, выбранных «сейчас», перепроверены: [11-my-choice.md](11-my-choice.md).
 
 Приоритет вузов (29.11.2026): 1. Queen Mary, 2. Liverpool, 3. Royal Holloway, 4. UEA, 5. Heriot-Watt.
 
@@ -14,11 +14,9 @@ GPA 3.09. Выбор ещё не сделан: у всех программ ст
 
 | Вуз и специальность | Код Болашака | Цена в год | Подать до | Прохожу ли | Следующий шаг |
 |---|---|---|---|---|---|
-| QMUL: Marketing and Digital Analytics | нет | £36 950 | не указано | да | под Болашак не подойдёт |
 | QMUL: Entrepreneurship and Innovation Management | 1.23, 4.16 | £34 650 | не указано | да | найти срок |
 | QMUL: International Marketing and Business Strategies | 4.18 | £36 950 | не указано | да | открыть модули |
 | QMUL: Management | 4.9, 4.18 | £36 950 | не указано | да | открыть модули |
-| QMUL: International Marketing and Consumer Psychology | нет | £36 950 | не указано | да | под Болашак не подойдёт |
 | Liverpool: Business Analytics and Big Data | 1.1 | £31 000 | 23.08.2027 | да, уточнить профиль диплома | письмо в приёмную |
 | Liverpool: Data Science and Artificial Intelligence | 1.1, 1.4 | £32 000 за 2026/27 | 23.08.2027 | под вопросом | письмо в приёмную |
 | Liverpool: Entrepreneurship and Innovation | 1.23, 4.16, 4.18 | £31 000 | 23.08.2027 | да | сверить модули после 30.04.2027 |
@@ -26,10 +24,8 @@ GPA 3.09. Выбор ещё не сделан: у всех программ ст
 | Royal Holloway: AI for Business | 1.4 | £28 100 | 20.08.2027 | да | сверить модули |
 | UEA: Digital Business and AI | 1.4, 4.16 | £25 700 за 2026/27 | не указано | порог для РК не найден | порог; подтвердить сентябрь (на странице есть «набор раз в год, в январе») |
 | Heriot-Watt: International Business Management | 4.16, 4.18 | £24 952 за 2026/27 | не указано | да, запас 0.09 | цена на 2027 |
-| Heriot-Watt: Business Analytics and Consultancy | нет | £25 704 | не указано | да, запас 0.09 | под Болашак не подойдёт |
-| Heriot-Watt: Business Strategy, Leadership and Change | нет | £25 704 | не указано | да, запас 0.09 | под Болашак не подойдёт |
 
-## Reach / Match / Safety (только программы с кодом)
+## Reach / Match / Safety
 
 Оценка по требованиям. Статистики поступления нет.
 

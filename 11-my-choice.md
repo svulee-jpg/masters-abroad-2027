@@ -1,6 +1,6 @@
 # Мой выбор: 5 вузов и специальности под вопросом (обновлено 29.11.2026)
 
-> Начато 24.11. Коды, цены и сроки восьми программ перепроверены 29.11. Более широкий разбор на 14 программ: [10-five-universities.md](10-five-universities.md).
+> Начато 24.11. Коды, цены и сроки перепроверены 29.11, в тот же день программы без названия в перечне убраны. Более широкий разбор на 10 программ: [10-five-universities.md](10-five-universities.md).
 
 Вкладка на сайте: https://claude.ai/artifact/AXHfRcDkEWumWTCgvQ7yVi#mychoice
 
@@ -24,30 +24,24 @@
 
 ## Рассматриваю сейчас (под вопросом)
 
-Проверено 29.11.2026: названия сверены дословно с русским «Перечнем приоритетных специальностей» 2026 года (редакция от 16.10.2026), цены взяты со страниц программ. Дословно в перечне 4 названия из 8. Порядок внутри вуза (1 и 2) предложила Claude, это совет.
+Проверено 29.11.2026: названия сверены дословно с русским «Перечнем приоритетных специальностей» 2026 года (редакция от 16.10.2026), цены взяты со страниц программ. Здесь только программы, чьё название есть в перечне дословно. Порядок строк идёт по приоритету вузов.
 
-| Вуз (выбор) | № в вузе | Специальность | Перечень Болашака | Цена в год | Подать до |
-|---|---|---|---|---|---|
-| Queen Mary (1) | 1 | [MSc Entrepreneurship and Innovation Management](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/entrepreneurship-and-innovation-management-msc/) | есть: 1.23, 4.16 | £34 650, депозит £2 000 | на странице нет |
-| Queen Mary (1) | 2 | [MSc International Marketing and Consumer Psychology](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-marketing-and-consumer-psychology-msc/) | нет (ближайшее Marketing and Consumer Psychology, 4.6) | £36 950, депозит £2 000 | на странице нет |
-| Liverpool (2) | 1 | [MSc Entrepreneurship and Innovation](https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc) | есть: 1.23, 4.16, 4.18 | £31 000 (заочно £15 500) | 23.08.2027 |
-| Liverpool (2) | 2 | [MSc Business Psychology and Strategic People Management](https://www.liverpool.ac.uk/courses/business-psychology-and-strategic-people-management-msc) | нет (есть Strategic People Management, 4.9) | £31 000 | 23.08.2027 |
-| Royal Holloway (3) | 1 | [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/) | есть: 1.4 | £28 100 | 20.08.2027 |
-| UEA (4) | 1 | [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai) | есть: 1.4, 4.16 | £25 700 (2026/27) | на странице нет |
-| UEA (4) | 2 | [MSc International Business and Innovation](https://www.uea.ac.uk/course/postgraduate/msc-international-business-and-innovation) | нет (есть International Business: 4.12, 4.16, 4.18) | £25 700 (2026/27) | на странице нет |
-| Heriot-Watt (5) | 1 | [MSc Business Strategy, Leadership and Change](https://www.hw.ac.uk/study/postgraduate/business-strategy-leadership-change) | нет (похожие: Strategy, Change and Leadership 4.9; Business Strategy and Entrepreneurship 4.16) | £25 704 (сентябрь 2027 и январь 2028; январь 2027 £24 952) | на странице нет |
+| Вуз (выбор) | Специальность | Перечень Болашака | Цена в год | Подать до |
+|---|---|---|---|---|
+| Queen Mary (1) | [MSc Entrepreneurship and Innovation Management](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/entrepreneurship-and-innovation-management-msc/) | есть: 1.23, 4.16 | £34 650, депозит £2 000 | на странице нет |
+| Liverpool (2) | [MSc Entrepreneurship and Innovation](https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc) | есть: 1.23, 4.16, 4.18 | £31 000 (заочно £15 500) | 23.08.2027 |
+| Royal Holloway (3) | [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/) | есть: 1.4 | £28 100 | 20.08.2027 |
+| UEA (4) | [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai) | есть: 1.4, 4.16 | £25 700 (2026/27) | на странице нет |
 
 ### Требования и сроки
-- QMUL: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0). У обеих страниц служебные данные помечены 2026/27, цену перепроверить.
-- Liverpool: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0), для второй программы принимают и Duolingo 125. Старт 27.09.2027. Срок 17 сентября 2027 на скриншотах относится к британским заявителям.
+- QMUL: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0). Служебные данные страницы помечены 2026/27, цену перепроверить.
+- Liverpool: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0). Старт 27.09.2027. Срок 17 сентября 2027 на скриншотах относится к британским заявителям.
 - Royal Holloway: 2:2 в любом предмете (2.67/4.0), IELTS 6.5 (не ниже 6.0). Подать до 27.06 (решение до 16.07) или 30.07 (до 13.08), крайний срок для иностранцев 20.08.2027.
 - UEA: 2:2 в любом предмете, IELTS 6.0 (не ниже 5.5), балла для Казахстана нет. Сентябрь 2027 указан среди стартов, но на той же странице написано, что набор раз в год, в январе. Январь 2027 раньше выпуска, следующий январь 2028.
-- Heriot-Watt: 2:2 в любом предмете при следах эссе и критического мышления, раздел про английский пуст.
 
 ### Очередь подачи (совет)
-1. Четыре программы с названием из перечня: QMUL Entrepreneurship and Innovation Management, Liverpool Entrepreneurship and Innovation, Royal Holloway AI for Business, UEA Digital Business and AI (после подтверждения сентября).
-2. Остальные четыре с их нынешними названиями под Болашак не подойдут.
-3. В Heriot-Watt выбранная программа не в перечне. Запасная из «Записано раньше»: International Business Management (4.16, 4.18). Не переносила, жду решения.
+1. Под Болашак: QMUL Entrepreneurship and Innovation Management, Liverpool Entrepreneurship and Innovation, Royal Holloway AI for Business, UEA Digital Business and AI (после подтверждения сентября).
+2. В Heriot-Watt сейчас ничего не выбрано. Из «Записано раньше» там в перечне есть International Business Management (4.16, 4.18). Не переносила, жду решения.
 
 ## Что известно про совпадение названий (29.11.2026)
 - 27.04.2026 министр науки сказал, что название специальности в приглашении должно полностью совпадать с перечнем и при расхождении отказывают ([zakon.kz](https://www.zakon.kz/obshestvo/6516067-nikto-stipendiyu-prosto-tak-ne-mozhet-dat-sayasat-nurbek-otvetil-na-kritiku-programmy-bolashak.html)).
@@ -56,6 +50,11 @@
 - Редакция перечня от 16.10.2026 прислана мной; редакций новее и перечня на 2027 год поиск 29.11 не нашёл. Страница: https://bolashak.gov.kz/ru/pretendentu/specialnosti. Весной 2027 сверить всё заново.
 
 ## Убрано по моей просьбе 29.11.2026
+- Названия нет в перечне Болашака (редакция от 16.10.2026):
+  - Queen Mary: MSc International Marketing and Consumer Psychology (ближайшее Marketing and Consumer Psychology, 4.6).
+  - Liverpool: MSc Business Psychology and Strategic People Management (есть Strategic People Management, 4.9).
+  - UEA: MSc International Business and Innovation (есть International Business: 4.12, 4.16, 4.18).
+  - Heriot-Watt: MSc Business Strategy, Leadership and Change (похожие: Strategy, Change and Leadership 4.9; Business Strategy and Entrepreneurship 4.16).
 - Liverpool: MSc AI for Digital Business. Точного названия в перечне Болашака не было.
 - UEA: MSc Fintech, AI and Data Science. Название в перечне Болашака не проверялось.
 - UEA: MSc Applied AI and Business Analytics. Название в перечне есть (код 1.4).
