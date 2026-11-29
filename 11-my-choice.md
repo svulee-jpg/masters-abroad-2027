@@ -42,14 +42,14 @@
 - [MSc Artificial Intelligence](https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/artificial-intelligence/): 2:2 по информатике или AI, либо сильные математика и программирование; IELTS 6.5 (не ниже 5.5); £25 500. Риск по профилю диплома.
 
 ### UEA (2:2 в любом предмете, IELTS 6.0, не ниже 5.5; срок не указан)
-- [MSc Artificial Intelligence](https://www.uea.ac.uk/course/postgraduate/msc-artificial-intelligence): £27 000 (2027/28), сентябрь 2027.
 - [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai): £25 700 (2026/27), сентябрьский старт подтвердить.
-- [MSc Applied AI and Business Analytics](https://www.uea.ac.uk/course/postgraduate/msc-applied-ai-and-business-analytics): £25 700 (2026/27), сентябрьский старт подтвердить.
-- [MSc Fintech, AI and Data Science](https://www.uea.ac.uk/course/postgraduate/msc-fintech-ai-and-data-science): £25 700 (2026/27), сентябрьский старт подтвердить.
 - [MSc International Business and Innovation](https://www.uea.ac.uk/course/postgraduate/msc-international-business-and-innovation): £25 700 (2026/27).
 
 ## Убрано по моей просьбе 29.11.2026
 - Liverpool: MSc AI for Digital Business. Точного названия в перечне Болашака не было.
+- UEA: MSc Fintech, AI and Data Science. Название в перечне Болашака не проверялось.
+- UEA: MSc Applied AI and Business Analytics. Название в перечне есть (код 1.4).
+- UEA: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
 
 ## Убрано с сайта 24.11.2026
 - [UEA MBA](https://www.uea.ac.uk/course/postgraduate/mba-master-of-business-administration): нужен 2:1 и минимум 3 года управленческой, профессиональной или предпринимательской работы; £29 700.
