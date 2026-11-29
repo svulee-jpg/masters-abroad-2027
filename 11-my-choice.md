@@ -24,7 +24,7 @@
 
 ## Рассматриваю сейчас (под вопросом)
 
-Проверено 29.11.2026: названия сверены дословно с русским «Перечнем приоритетных специальностей» 2026 года (PDF от 12.05.2026), цены взяты со страниц программ. Дословно в перечне 3 названия из 8. Порядок внутри вуза (1 и 2) предложила Claude, это совет.
+Проверено 29.11.2026: названия сверены дословно с русским «Перечнем приоритетных специальностей» 2026 года (редакция от 16.10.2026), цены взяты со страниц программ. Дословно в перечне 4 названия из 8. Порядок внутри вуза (1 и 2) предложила Claude, это совет.
 
 | Вуз (выбор) | № в вузе | Специальность | Перечень Болашака | Цена в год | Подать до |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 | Queen Mary (1) | 2 | [MSc International Marketing and Consumer Psychology](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/international-marketing-and-consumer-psychology-msc/) | нет (ближайшее Marketing and Consumer Psychology, 4.6) | £36 950, депозит £2 000 | на странице нет |
 | Liverpool (2) | 1 | [MSc Entrepreneurship and Innovation](https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc) | есть: 1.23, 4.16, 4.18 | £31 000 (заочно £15 500) | 23.08.2027 |
 | Liverpool (2) | 2 | [MSc Business Psychology and Strategic People Management](https://www.liverpool.ac.uk/courses/business-psychology-and-strategic-people-management-msc) | нет (есть Strategic People Management, 4.9) | £31 000 | 23.08.2027 |
-| Royal Holloway (3) | 1 | [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/) | нет | £28 100 | 20.08.2027 |
+| Royal Holloway (3) | 1 | [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/) | есть: 1.4 | £28 100 | 20.08.2027 |
 | UEA (4) | 1 | [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai) | есть: 1.4, 4.16 | £25 700 (2026/27) | на странице нет |
 | UEA (4) | 2 | [MSc International Business and Innovation](https://www.uea.ac.uk/course/postgraduate/msc-international-business-and-innovation) | нет (есть International Business: 4.12, 4.16, 4.18) | £25 700 (2026/27) | на странице нет |
 | Heriot-Watt (5) | 1 | [MSc Business Strategy, Leadership and Change](https://www.hw.ac.uk/study/postgraduate/business-strategy-leadership-change) | нет (похожие: Strategy, Change and Leadership 4.9; Business Strategy and Entrepreneurship 4.16) | £25 704 (сентябрь 2027 и январь 2028; январь 2027 £24 952) | на странице нет |
@@ -45,15 +45,15 @@
 - Heriot-Watt: 2:2 в любом предмете при следах эссе и критического мышления, раздел про английский пуст.
 
 ### Очередь подачи (совет)
-1. Три программы с названием из перечня: QMUL Entrepreneurship and Innovation Management, Liverpool Entrepreneurship and Innovation, UEA Digital Business and AI (после подтверждения сентября).
-2. Остальные пять после ответа ЦМП о названиях.
-3. В Royal Holloway и Heriot-Watt среди выбранного нет названий из перечня. Запасные из «Записано раньше»: Business Analytics (1.1) и International Business Management (4.16, 4.18). Их не переносила, жду решения.
+1. Четыре программы с названием из перечня: QMUL Entrepreneurship and Innovation Management, Liverpool Entrepreneurship and Innovation, Royal Holloway AI for Business, UEA Digital Business and AI (после подтверждения сентября).
+2. Остальные четыре с их нынешними названиями под Болашак не подойдут.
+3. В Heriot-Watt выбранная программа не в перечне. Запасная из «Записано раньше»: International Business Management (4.16, 4.18). Не переносила, жду решения.
 
 ## Что известно про совпадение названий (29.11.2026)
-- Министр науки в мае 2026 говорил, что комиссия смотрит учебную программу целиком: [baq.kz](https://rus.baq.kz/narusheniy-ne-bylo-ministr-otvetil-na-kritiku-vokrug-grantov-bolashak-po-ii-320028318/). Несовпавшее название ещё не отказ, гарантии нет.
-- Добавить английское название в перечень просят через info@bolashak.gov.kz или eotinish.kz ([блог Болашака](https://bolashak.gov.kz/ru/blog-pervogo-rukovoditelya?start=10)).
-- На сайте Болашака есть загрузки перечня новее нашего PDF, открыть их не удалось. Свежий список: https://bolashak.gov.kz/ru/pretendentu/specialnosti. Перечень 2027 года не найден.
-- С 02.06.2026 изменены правила: для части категорий специальность бакалавриата должна быть родственной выбранной ([zakon.kz](https://www.zakon.kz/pravo/6519104-izmenilis-pravila-otbora-pretendentov-na-poluchenie-stipendii-bolashak.html)). Касается ли это самостоятельно поступающих, не подтверждено.
+- 27.04.2026 министр науки сказал, что название специальности в приглашении должно полностью совпадать с перечнем и при расхождении отказывают ([zakon.kz](https://www.zakon.kz/obshestvo/6516067-nikto-stipendiyu-prosto-tak-ne-mozhet-dat-sayasat-nurbek-otvetil-na-kritiku-programmy-bolashak.html)).
+- В [Правилах отбора](https://zakon.uchet.kz/rus/docs/P080000573_) (редакция от 20.05.2026) отдельного порядка для несовпавших названий нет. Слова министра от 26.05.2026 о комиссии, которая смотрит учебную программу ([baq.kz](https://rus.baq.kz/narusheniy-ne-bylo-ministr-otvetil-na-kritiku-vokrug-grantov-bolashak-po-ii-320028318/)), были ответом на критику уже выданных стипендий. Раньше я по ним писала, что несовпавшее название ещё не отказ: это слишком оптимистично.
+- По тексту тех же Правил (п. 9) требования родственной специальности бакалавриата и GPA 3.0 названы для категорий из подпунктов 2, 3, 4, 5 и 7 пункта 4. Самостоятельно поступивших (подпункт 1) среди них нет.
+- Редакция перечня от 16.10.2026 прислана мной; редакций новее и перечня на 2027 год поиск 29.11 не нашёл. Страница: https://bolashak.gov.kz/ru/pretendentu/specialnosti. Весной 2027 сверить всё заново.
 
 ## Убрано по моей просьбе 29.11.2026
 - Liverpool: MSc AI for Digital Business. Точного названия в перечне Болашака не было.
@@ -67,7 +67,7 @@
 - [UEA MBA](https://www.uea.ac.uk/course/postgraduate/mba-master-of-business-administration): нужен 2:1 и минимум 3 года управленческой, профессиональной или предпринимательской работы; £29 700.
 
 ## Записано раньше (22.11.2026), не подтверждено в новом выборе
-- Queen Mary: MSc Management (4.18; £36 950); MSc International Marketing and Business Strategies (4.18; £36 950).
+- Queen Mary: MSc Management (4.9, 4.18; £36 950); MSc International Marketing and Business Strategies (4.18; £36 950).
 - UEA: MSc Sustainable Business Management (4.16, 4.18; IELTS 6.0; старт только в январе).
 - Heriot-Watt: MSc International Business Management (4.16, 4.18; £24 952 по ставке 2026/27).
 - Royal Holloway: MSc Business Analytics (1.1; £28 100; до 20.08.2027).
