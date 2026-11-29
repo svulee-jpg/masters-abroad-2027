@@ -33,13 +33,11 @@
 
 ### Heriot-Watt (Эдинбург, 1 год, сентябрь или январь)
 Срок подачи не указан, раздел английского пуст.
-- [MSc Artificial Intelligence](https://www.hw.ac.uk/study/postgraduate/artificial-intelligence): 2:2, смотрят вычисления и программирование, нужно резюме; £27 080 (сентябрь 2027).
 - [MSc Business Strategy, Leadership and Change](https://www.hw.ac.uk/study/postgraduate/business-strategy-leadership-change): 2:2 в любом предмете; £25 704 (сентябрь 2027); названия в перечне нет.
 
 ### Royal Holloway
 Подать до 27.06.2027 (решение до 16.07) или до 30.07 (решение до 13.08); последний срок для иностранцев 20.08.2027.
 - [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/): 2:2 в любом предмете (2.67/4.0); IELTS 6.5 (не ниже 6.0); £28 100.
-- [MSc Artificial Intelligence](https://www.royalholloway.ac.uk/studying-here/postgraduate/computer-science/artificial-intelligence/): 2:2 по информатике или AI, либо сильные математика и программирование; IELTS 6.5 (не ниже 5.5); £25 500. Риск по профилю диплома.
 
 ### UEA (2:2 в любом предмете, IELTS 6.0, не ниже 5.5; срок не указан)
 - [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai): £25 700 (2026/27), сентябрьский старт подтвердить.
@@ -50,6 +48,8 @@
 - UEA: MSc Fintech, AI and Data Science. Название в перечне Болашака не проверялось.
 - UEA: MSc Applied AI and Business Analytics. Название в перечне есть (код 1.4).
 - UEA: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
+- Heriot-Watt: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
+- Royal Holloway: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
 
 ## Убрано с сайта 24.11.2026
 - [UEA MBA](https://www.uea.ac.uk/course/postgraduate/mba-master-of-business-administration): нужен 2:1 и минимум 3 года управленческой, профессиональной или предпринимательской работы; £29 700.
