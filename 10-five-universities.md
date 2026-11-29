@@ -6,6 +6,8 @@ GPA 3.09. Выбор ещё не сделан: у всех программ ст
 
 «Нет» в колонке кода значит, что точного названия в перечне специальностей Болашака 2026 года не нашлось.
 
+Приоритет вузов (29.11.2026): 1. Queen Mary, 2. Liverpool, 3. Royal Holloway, 4. UEA, 5. Heriot-Watt.
+
 ## Таблица выбора
 
 | Вуз и специальность | Код Болашака | Цена в год | Подать до | Прохожу ли | Следующий шаг |
@@ -18,12 +20,12 @@ GPA 3.09. Выбор ещё не сделан: у всех программ ст
 | Liverpool: Business Analytics and Big Data | 1.1 | £31 000 | 23.08.2027 | да, уточнить профиль диплома | письмо в приёмную |
 | Liverpool: Data Science and Artificial Intelligence | 1.1, 1.4 | £32 000 за 2026/27 | 23.08.2027 | под вопросом | письмо в приёмную |
 | Liverpool: Entrepreneurship and Innovation | 1.23, 4.16, 4.18 | £31 000 | 23.08.2027 | да | сверить модули после 30.04.2027 |
+| Royal Holloway: Business Analytics | 1.1 | £28 100 | 20.08.2027 | требования не перепроверены | открыть страницу |
+| Royal Holloway: AI for Business | нет | £28 100 | 20.08.2027 | да | спросить ЦМП |
 | UEA: Digital Business and AI | 1.4, 4.16 | £25 700 за 2026/27 | не указано | порог для РК не найден | порог и сентябрьский старт |
 | Heriot-Watt: International Business Management | 4.16, 4.18 | £24 952 за 2026/27 | не указано | да, запас 0.09 | цена на 2027 |
 | Heriot-Watt: Business Analytics and Consultancy | нет | £25 704 | не указано | да, запас 0.09 | спросить ЦМП |
 | Heriot-Watt: Business Strategy, Leadership and Change | нет | £25 704 | не указано | да, запас 0.09 | спросить ЦМП |
-| Royal Holloway: Business Analytics | 1.1 | £28 100 | 20.08.2027 | требования не перепроверены | открыть страницу |
-| Royal Holloway: AI for Business | нет | £28 100 | 20.08.2027 | да | спросить ЦМП |
 
 ## Reach / Match / Safety (только программы с кодом)
 

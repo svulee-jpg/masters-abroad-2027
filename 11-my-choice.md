@@ -12,13 +12,15 @@
 
 ## Пять вузов
 
-| Вуз | Russell Group | QS 2027 | THE 2027 | GPA (3.09) |
-|---|---|---|---|---|
-| Queen Mary University of London | да | 103 | =129 | 2:2 = 2.67, 2:1 = 3.33: проходит на 2:2, запас 0.42 |
-| University of Liverpool | да | 139 | =154 | общий минимум магистратуры 2.9: проходит |
-| University of East Anglia (UEA) | нет | 381 | 301–325 | 2:2 в любом предмете, балла для Казахстана нет: «GPA проверить» |
-| Heriot-Watt University | нет | 325 | 451–500 | 2:2 = 3.0, 2:1 = 3.4: запас 0.09 |
-| Royal Holloway, University of London | нет | =485 | 401–450 | 2:2 = 2.67: запас 0.42 |
+Приоритет вузов (29.11.2026): 1. Queen Mary, 2. Liverpool, 3. Royal Holloway, 4. UEA, 5. Heriot-Watt.
+
+| Выбор | Вуз | Russell Group | QS 2027 | THE 2027 | GPA (3.09) |
+|---|---|---|---|---|---|
+| 1 | Queen Mary University of London | да | 103 | =129 | 2:2 = 2.67, 2:1 = 3.33: проходит на 2:2, запас 0.42 |
+| 2 | University of Liverpool | да | 139 | =154 | общий минимум магистратуры 2.9: проходит |
+| 3 | Royal Holloway, University of London | нет | =485 | 401–450 | 2:2 = 2.67: запас 0.42 |
+| 4 | University of East Anglia (UEA) | нет | 381 | 301–325 | 2:2 в любом предмете, балла для Казахстана нет: «GPA проверить» |
+| 5 | Heriot-Watt University | нет | 325 | 451–500 | 2:2 = 3.0, 2:1 = 3.4: запас 0.09 |
 
 ## Рассматриваю сейчас (под вопросом)
 
@@ -31,10 +33,6 @@
 - [MSc Entrepreneurship and Innovation](https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc)
 - [MSc Business Psychology and Strategic People Management](https://www.liverpool.ac.uk/courses/business-psychology-and-strategic-people-management-msc)
 
-### Heriot-Watt (Эдинбург, 1 год, сентябрь или январь)
-Срок подачи не указан, раздел английского пуст.
-- [MSc Business Strategy, Leadership and Change](https://www.hw.ac.uk/study/postgraduate/business-strategy-leadership-change): 2:2 в любом предмете; £25 704 (сентябрь 2027); названия в перечне нет.
-
 ### Royal Holloway
 Подать до 27.06.2027 (решение до 16.07) или до 30.07 (решение до 13.08); последний срок для иностранцев 20.08.2027.
 - [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/): 2:2 в любом предмете (2.67/4.0); IELTS 6.5 (не ниже 6.0); £28 100.
@@ -42,6 +40,10 @@
 ### UEA (2:2 в любом предмете, IELTS 6.0, не ниже 5.5; срок не указан)
 - [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai): £25 700 (2026/27), сентябрьский старт подтвердить.
 - [MSc International Business and Innovation](https://www.uea.ac.uk/course/postgraduate/msc-international-business-and-innovation): £25 700 (2026/27).
+
+### Heriot-Watt (Эдинбург, 1 год, сентябрь или январь)
+Срок подачи не указан, раздел английского пуст.
+- [MSc Business Strategy, Leadership and Change](https://www.hw.ac.uk/study/postgraduate/business-strategy-leadership-change): 2:2 в любом предмете; £25 704 (сентябрь 2027); названия в перечне нет.
 
 ## Убрано по моей просьбе 29.11.2026
 - Liverpool: MSc AI for Digital Business. Точного названия в перечне Болашака не было.

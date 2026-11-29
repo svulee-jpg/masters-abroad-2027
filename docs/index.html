@@ -639,7 +639,7 @@ details.mc-earlier summary { cursor: pointer; color: var(--accent); font-size: 1
 <section id="mychoice">
   <p class="kicker">Черновик · обновлено 29.11.2026</p>
   <h2>Мой выбор: 5 вузов и специальности</h2>
-  <p class="sec-note">Пять вузов, которые отмечены у тебя звёздочкой в таблице университетов, и специальности, которые ты рассматриваешь сейчас. Ты открываешь сайты вузов и присылаешь названия, они записываются сюда. Пока ничего не подтверждено: всё в статусе «под вопросом». Сюда попадают только программы, которые проходят по твоему GPA. Внутри каждого вуза сверху стоят те, что проходят без оговорок, и сначала гибриды с AI, потом чистый AI, потом бизнес.</p>
+  <p class="sec-note">Пять вузов, которые отмечены у тебя звёздочкой в таблице университетов, и специальности, которые ты рассматриваешь сейчас. Ты открываешь сайты вузов и присылаешь названия, они записываются сюда. Пока ничего не подтверждено: всё в статусе «под вопросом». Вузы стоят по твоим приоритетам, от первого выбора к пятому. Сюда попадают только программы, которые проходят по твоему GPA. Внутри каждого вуза сверху стоят те, что проходят без оговорок, и сначала гибриды с AI, потом чистый AI, потом бизнес.</p>
   <div class="mc-sum" id="mc-sum"></div>
   <div class="callout warn"><p><b>Как это пополняется.</b> Присылай название специальности или скриншот страницы программы. Она появится у своего вуза в блоке «Рассматриваю сейчас». Программы, которые были записаны раньше (22.11.2026), лежат в свёрнутом блоке у каждого вуза: их можно вернуть или убрать по твоему слову.</p></div>
   <div class="mc-grid" id="mc-grid"></div>
@@ -669,6 +669,14 @@ details.mc-earlier summary { cursor: pointer; color: var(--accent); font-size: 1
           { n: "MSc Business Psychology and Strategic People Management", t: "biz", code: "название в перечне не проверено", req: "ещё не открыты", fee: "ещё не открыта", dl: "на странице до 17 сентября 2027 при стране «Великобритания»; для Казахстана проверить", seen: "24.11, 17:04", note: "Про психологию и управление людьми, не про AI. 12 месяцев очно или 24 месяца заочно, старт 27 сентября 2027", url: "https://www.liverpool.ac.uk/courses/business-psychology-and-strategic-people-management-msc" }
         ],
         earlier: [] },
+      { n: "Royal Holloway, University of London", s: "Royal Holloway", rg: false, qs: "=485", the: "401–450",
+        gpa: "2:2 = 2.67 из 4.0. У тебя " + GPA + ": запас 0.42",
+        now: [
+          { n: "MSc AI for Business", t: "hyb", code: "1.4", req: "2:2 или эквивалент, любой предмет. Для Казахстана на странице выбрано: бакалавр или специалист с 3.5 из 5, 75% или 2.67 из 4.33, или 2.67 из 4 в целом. IELTS 6.5, не ниже 6.0", fee: "£28 100 в год (2027/28)", dl: "подать до 27 июня 2027 (решение до 16 июля) или до 30 июля (решение до 13 августа); последний срок для иностранных 20 августа 2027", seen: "24.11, 17:13", note: "Школа бизнеса, 1 год очно. Главная ставка на AI вместе с бизнесом, консалтинговый проект в программе", url: "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/" }
+        ],
+        earlier: [
+          { n: "MSc Business Analytics", d: "код 1.1, 2:2, IELTS 6.5, £28 100 в год, подать до 20 августа 2027" }
+        ] },
       { n: "University of East Anglia (UEA)", s: "UEA", rg: false, qs: "381", the: "301–325",
         fit: "chk",
         gpa: "Программы просят 2:2 в любом предмете. Балла для Казахстана на страницах нет",
@@ -686,14 +694,6 @@ details.mc-earlier summary { cursor: pointer; color: var(--accent); font-size: 1
         ],
         earlier: [
           { n: "MSc International Business Management", d: "коды 4.16 · 4.18, 2:2, IELTS 6.0, £24 952 в год (ставка 2026/27)", url: "https://www.hw.ac.uk/study/postgraduate/international-business-management" }
-        ] },
-      { n: "Royal Holloway, University of London", s: "Royal Holloway", rg: false, qs: "=485", the: "401–450",
-        gpa: "2:2 = 2.67 из 4.0. У тебя " + GPA + ": запас 0.42",
-        now: [
-          { n: "MSc AI for Business", t: "hyb", code: "1.4", req: "2:2 или эквивалент, любой предмет. Для Казахстана на странице выбрано: бакалавр или специалист с 3.5 из 5, 75% или 2.67 из 4.33, или 2.67 из 4 в целом. IELTS 6.5, не ниже 6.0", fee: "£28 100 в год (2027/28)", dl: "подать до 27 июня 2027 (решение до 16 июля) или до 30 июля (решение до 13 августа); последний срок для иностранных 20 августа 2027", seen: "24.11, 17:13", note: "Школа бизнеса, 1 год очно. Главная ставка на AI вместе с бизнесом, консалтинговый проект в программе", url: "https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/" }
-        ],
-        earlier: [
-          { n: "MSc Business Analytics", d: "код 1.1, 2:2, IELTS 6.5, £28 100 в год, подать до 20 августа 2027" }
         ] }
     ];
     var TYPES = { ai: ["чистый AI", "good"], hyb: ["гибрид AI", "good"], ana: ["аналитика", "info"], biz: ["бизнес и менеджмент", "mute"] };
@@ -724,8 +724,8 @@ details.mc-earlier summary { cursor: pointer; color: var(--accent); font-size: 1
       '<div class="mc-tile"><b>' + UNIS.length + '</b><span>вузов в твоём выборе</span></div>' +
       '<div class="mc-tile"><b>' + total + '</b><span>специальностей под вопросом</span></div>' +
       '<div class="mc-tile"><b>' + fitOk + ' из ' + total + '</b><span>проходят по GPA 3.09 без оговорок</span></div>';
-    document.getElementById("mc-grid").innerHTML = UNIS.map(function (u) {
-      return '<article class="mc-card"><h3>' + esc(u.n) + '</h3><div class="mc-meta"><span class="pill ' + (u.rg ? "good" : "mute") + '">' + (u.rg ? "Russell Group" : "вне Russell Group") + '</span><span class="pill info">QS ' + esc(u.qs) + '</span><span class="pill info">THE ' + esc(u.the) + '</span></div>' +
+    document.getElementById("mc-grid").innerHTML = UNIS.map(function (u, i) {
+      return '<article class="mc-card"><h3>' + esc(u.n) + '</h3><div class="mc-meta"><span class="pill warn">' + (i + 1) + '-й выбор</span><span class="pill ' + (u.rg ? "good" : "mute") + '">' + (u.rg ? "Russell Group" : "вне Russell Group") + '</span><span class="pill info">QS ' + esc(u.qs) + '</span><span class="pill info">THE ' + esc(u.the) + '</span></div>' +
         '<p class="mc-facts">' + esc(u.gpa) + '</p><p class="mc-lbl">Рассматриваю сейчас</p>' +
         (u.now.length ? u.now.map(prog).join("") : '<div class="mc-wait">Пока не выбрано. Жду от тебя название специальности.</div>') +
         earlier(u) + '</article>';
@@ -735,8 +735,8 @@ details.mc-earlier summary { cursor: pointer; color: var(--accent); font-size: 1
       : "";
     var out = document.getElementById("mc-status");
     document.getElementById("mc-copy").addEventListener("click", function () {
-      var txt = "Мой выбор (под вопросом), 29.11.2026\n" + UNIS.map(function (u) {
-        return u.s + ": " + (u.now.length ? u.now.map(function (p) { return p.n; }).join("; ") : "пока не выбрано");
+      var txt = "Мой выбор (под вопросом), 29.11.2026\n" + UNIS.map(function (u, i) {
+        return (i + 1) + ". " + u.s + ": " + (u.now.length ? u.now.map(function (p) { return p.n; }).join("; ") : "пока не выбрано");
       }).join("\n");
       try {
         navigator.clipboard.writeText(txt).then(function () { out.textContent = "Список скопирован."; }, function () { out.textContent = "Не удалось скопировать, выдели текст вручную."; });
