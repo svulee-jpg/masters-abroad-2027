@@ -2,7 +2,7 @@
 
 Полный разбор с колонкой «Решение»: https://claude.ai/artifact/MLZ8WtnwvxkeBHupTUnqjK (доступен из моего аккаунта Claude).
 
-GPA 3.09. Выбор ещё не сделан: у всех программ статус «не решила». 29.11.2026 из списка убрана Heriot-Watt MSc Applied Data Science, осталось 19 программ. Все программы очные, годовые.
+GPA 3.09. Выбор ещё не сделан: у всех программ статус «не решила». 29.11.2026 из списка убраны Heriot-Watt MSc Applied Data Science и Liverpool MSc AI for Digital Business, осталось 18 программ. Все программы очные, годовые.
 
 «Нет» в колонке кода значит, что точного названия в перечне специальностей Болашака 2026 года не нашлось.
 
@@ -18,7 +18,6 @@ GPA 3.09. Выбор ещё не сделан: у всех программ ст
 | Liverpool: Business Analytics and Big Data | 1.1 | £31 000 | 23.08.2027 | да, уточнить профиль диплома | письмо в приёмную |
 | Liverpool: Data Science and Artificial Intelligence | 1.1, 1.4 | £32 000 за 2026/27 | 23.08.2027 | под вопросом | письмо в приёмную |
 | Liverpool: Entrepreneurship and Innovation | 1.23, 4.16, 4.18 | £31 000 | 23.08.2027 | да | сверить модули после 30.04.2027 |
-| Liverpool: AI for Digital Business | нет | £33 000 | 23.08.2027 | да | спросить ЦМП |
 | UEA: Digital Business and AI | 1.4, 4.16 | £25 700 за 2026/27 | не указано | порог для РК не найден | порог и сентябрьский старт |
 | UEA: Applied AI and Business Analytics | 1.4 | £25 700 за 2026/27 | не указано | порог для РК не найден | порог и сентябрьский старт |
 | UEA: Artificial Intelligence | 1.4 | £27 000 | не указано | порог для РК не найден | уточнить порог |
@@ -56,6 +55,6 @@ GPA 3.09. Выбор ещё не сделан: у всех программ ст
 
 ## На этой неделе
 
-- [ ] Спросить в ЦМП, примут ли AI for Business, AI for Digital Business, Marketing and Digital Analytics и Business Analytics and Consultancy.
+- [ ] Спросить в ЦМП, примут ли AI for Business, Marketing and Digital Analytics и Business Analytics and Consultancy.
 - [ ] Написать в Liverpool, засчитывается ли диплом AI Business для Business Analytics and Big Data и Data Science and AI (текст письма в документе по ссылке выше).
 - [ ] Записаться на IELTS с датой до 31 декабря.

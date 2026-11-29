@@ -28,7 +28,6 @@
 
 ### Liverpool (старт 27.09.2027)
 Срок «Apply by 17 September 2027» на скриншотах относится к британским заявителям; для иностранцев записано 23.08.2027.
-- [MSc AI for Digital Business](https://www.liverpool.ac.uk/courses/ai-for-digital-business-msc): 2:2 в любом предмете; IELTS 6.5 (не ниже 6.0); £33 000; точного названия в перечне нет.
 - [MSc Entrepreneurship and Innovation](https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc)
 - [MSc Business Psychology and Strategic People Management](https://www.liverpool.ac.uk/courses/business-psychology-and-strategic-people-management-msc)
 
@@ -48,6 +47,9 @@
 - [MSc Applied AI and Business Analytics](https://www.uea.ac.uk/course/postgraduate/msc-applied-ai-and-business-analytics): £25 700 (2026/27), сентябрьский старт подтвердить.
 - [MSc Fintech, AI and Data Science](https://www.uea.ac.uk/course/postgraduate/msc-fintech-ai-and-data-science): £25 700 (2026/27), сентябрьский старт подтвердить.
 - [MSc International Business and Innovation](https://www.uea.ac.uk/course/postgraduate/msc-international-business-and-innovation): £25 700 (2026/27).
+
+## Убрано по моей просьбе 29.11.2026
+- Liverpool: MSc AI for Digital Business. Точного названия в перечне Болашака не было.
 
 ## Убрано с сайта 24.11.2026
 - [UEA MBA](https://www.uea.ac.uk/course/postgraduate/mba-master-of-business-administration): нужен 2:1 и минимум 3 года управленческой, профессиональной или предпринимательской работы; £29 700.

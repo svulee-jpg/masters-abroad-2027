@@ -16,7 +16,6 @@
 
 - Queen Mary, MSc Entrepreneurship and Innovation Management (коды 1.23 и 4.16, 2:2 = 2.67/4.0, £34 650, IELTS 6.5/6.0, срок на странице не найден).
 - Lancaster, MSc Management and Artificial Intelligence (коды 1.4 и 1.23, 2:2 = 3.0/4.0, £30 900, IELTS 6.5/6.0, срок на странице не найден).
-- Liverpool, MSc AI for Digital Business (2:2, минимум для Казахстана 2.9/4.0, £33 000, IELTS 6.5/6.0, срок 23 августа 2027; названия «AI for Digital Business» нет в перечне Болашака).
 - Reading, MSc Applied Artificial Intelligence for Business (код 1.4, good second class, диапазон для Казахстана 2.6–3.0/4.0, IELTS 6.5/5.5).
 - Sussex, MSc Strategic Innovation Management и MSc Entrepreneurship and Innovation (коды 1.23, 4.16, 4.18; общий минимум для Казахстана 3.0/4.0, запас 0.09; срок 1 августа 2027).
 - York, MSc Entrepreneurship and Innovation Management (коды 1.23 и 4.16) и MSc International Business (коды 4.12, 4.16, 4.18): 2:2 = 3.0/4.0, запас 0.09, £32 900, IELTS 6.5/6.0, срок на странице не найден.
