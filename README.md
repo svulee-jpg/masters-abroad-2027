@@ -2,9 +2,14 @@
 
 Единое место для всего, что связано с поступлением в магистратуру на осень 2027: правила Болашака, сроки, IELTS, британские вузы, другие страны, чек-листы и открытые вопросы.
 
-Статус: **29.11.2026**. Репозиторий приватный. Приоритеты: 1 Великобритания (Болашак), 2 Европа (Erasmus Mundus), 3 Китай.
+Статус: **03.12.2026**. Репозиторий приватный. Приоритеты: 1 Великобритания (Болашак), 2 Европа (Erasmus Mundus), 3 Китай.
 
-Сайт «Saule's Master's Degree Roadmap» (всё в одном файле: карта времени, направления, вузы, GPA и IELTS, Болашак, Европа, Китай, календарь, карта программ с фильтрами, конкурсы и хакатоны для портфолио; тёмный золотой дизайн с обратным отсчётом до дедлайнов): https://claude.ai/artifact/AXHfRcDkEWumWTCgvQ7yVi. Исходник: [site/index.html](site/index.html). Копия того же файла лежит в docs/index.html (после правки копировать: `cp site/index.html docs/index.html && cp -r site/img docs/`). Репозиторий приватный, GitHub Pages выключен, поэтому открытой ссылки для других людей нет; сайт доступен мне по ссылке Claude выше.
+Две ссылки на сайт (британская часть обновляется на обеих сразу; репозиторий приватный, GitHub Pages выключен, поэтому открываются они только из аккаунта Claude):
+
+- Основной сайт, все разделы (карта времени, направления, вузы, GPA и IELTS, Болашак, Европа, Китай, календарь, карта программ, конкурсы и хакатоны): https://claude.ai/artifact/AXHfRcDkEWumWTCgvQ7yVi. Исходник: [site/index.html](site/index.html).
+- Только Великобритания (выбор вузов, требования, сроки, Болашак, программы, стипендии): https://claude.ai/artifact/3HYw8dG5kzKAjRknsEP6Ys. Исходник: [site-uk/index.html](site-uk/index.html). Её собирают из основного файла, убирая Европу, Китай, конкурсы и картинки.
+
+Копия основного файла лежит в docs/index.html (после правки копировать: `cp site/index.html docs/index.html && cp -r site/img docs/`).
 
 ## Срочно (ближайшие 2 недели)
 
@@ -29,12 +34,14 @@
 | [08-time-map.md](08-time-map.md) | Карта времени ноябрь 2026 – октябрь 2027 по дорожкам: подготовка, Великобритания, Европа, Китай, Болашак |
 | [09-my-shortlist.md](09-my-shortlist.md) | Программы, которые я выбираю на сайтах вузов (пока пусто; Imperial снят, архив в docs/) |
 | [10-five-universities.md](10-five-universities.md) | Пять вузов: 10 специальностей для выбора, коды Болашака, цены, сроки, Reach / Match / Safety (29.11.2026) |
-| [11-my-choice.md](11-my-choice.md) | «Мой выбор»: пять вузов и специальности под вопросом (24.11.2026) |
+| [11-my-choice.md](11-my-choice.md) | «Мой выбор»: шесть вузов и программы, прошедшие проверку по критериям Болашака (03.12.2026) |
+| [12-scholarships-uk.md](12-scholarships-uk.md) | Запасные стипендии для Великобритании: Chevening, Sekforde House Trust, Early Deposit Liverpool (проверено 01.12.2026) |
 | [data/deadlines.csv](data/deadlines.csv) | Дедлайны в машиночитаемом виде |
 | [data/transcript.csv](data/transcript.csv) | Транскрипт AITU: 39 курсов, кредиты, оценки (22.11.2026) |
 | [docs/sources.md](docs/sources.md) | Источники со ссылками |
 | [docs/archive-korea-and-other-grants.md](docs/archive-korea-and-other-grants.md) | Архив: Корея и другие гранты из карты от 11.10.2026 (не входят в текущий план) |
-| [site/index.html](site/index.html) | Исходник сайта Saule's Master's Degree Roadmap |
+| [site/index.html](site/index.html) | Исходник основного сайта Saule's Master's Degree Roadmap |
+| [site-uk/index.html](site-uk/index.html) | Исходник британского сайта Saule's UK Master's 2027 |
 | [data/contests.json](data/contests.json) | 40 конкурсов и хакатонов для раздела 12 сайта (данные проверены 23.11.2026) |
 
 ## Принятые решения

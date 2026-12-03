@@ -1,75 +1,95 @@
-# Мой выбор: 5 вузов и специальности под вопросом (обновлено 29.11.2026)
+# Мой выбор: 6 вузов и программы, прошедшие проверку (обновлено 03.12.2026)
 
-> Начато 24.11. Коды, цены и сроки перепроверены 29.11, в тот же день программы без названия в перечне убраны. Более широкий разбор на 10 программ: [10-five-universities.md](10-five-universities.md).
+> Состояние на 01.12.2026, вечер; в репозиторий перенесено 03.12.2026. Запасные стипендии вынесены в [12-scholarships-uk.md](12-scholarships-uk.md). Более широкий разбор на 10 программ (старый, 29.11): [10-five-universities.md](10-five-universities.md).
 
 Вкладка на сайте: https://claude.ai/artifact/AXHfRcDkEWumWTCgvQ7yVi#mychoice
+Британская страница (те же разделы только по Великобритании): https://claude.ai/artifact/3HYw8dG5kzKAjRknsEP6Ys
 
-## Правило ведения (моё решение 24.11.2026)
+Правило: британская часть обновляется на обеих страницах сразу. Меняешь выбор, требования, сроки, уровни или программы на одной, меняй и на другой.
 
-Я захожу на сайты пяти вузов, отмеченных звёздочкой, и присылаю специальности, на которые, возможно, подамся. Всё присланное идёт в блок «Рассматриваю сейчас» со статусом «под вопросом». Ничего не подтверждено, пока я не скажу. Программы, записанные раньше (22.11.2026), лежат в блоке «Записано раньше».
+## Действующее правило ведения (Сауле, 01.12.2026, 17:31)
 
-24.11.2026, 17:23: на сайт попадает только то, что проходит по GPA 3.09. У каждой программы стоит отметка «GPA проходит» или «GPA проверить».
+Сауле присылает программы. Каждую проверяют полностью по критериям ниже. Если программа проходит по всем аспектам, она вписывается в список выбора. Если специальности нет в перечне Болашака, её не добавляют. Названия выбранных специальностей должны совпадать с перечнем дословно (17:28). Выбор по-прежнему делает Сауле.
 
-## Пять вузов
+Это заменяет порядок от 24.11 (записывать всё присланное как «под вопросом»).
 
-Приоритет вузов (29.11.2026): 1. Queen Mary, 2. Liverpool, 3. Royal Holloway, 4. UEA, 5. Heriot-Watt.
+### Критерии
 
-| Выбор | Вуз | Russell Group | QS 2027 | THE 2027 | GPA (3.09) |
-|---|---|---|---|---|---|
-| 1 | Queen Mary University of London | да | 103 | =129 | 2:2 = 2.67, 2:1 = 3.33: проходит на 2:2, запас 0.42 |
-| 2 | University of Liverpool | да | 139 | =154 | общий минимум магистратуры 2.9: проходит |
-| 3 | Royal Holloway, University of London | нет | =485 | 401–450 | 2:2 = 2.67: запас 0.42 |
-| 4 | University of East Anglia (UEA) | нет | 381 | 301–325 | 2:2 в любом предмете, балла для Казахстана нет: «GPA проверить» |
-| 5 | Heriot-Watt University | нет | 325 | 451–500 | 2:2 = 3.0, 2:1 = 3.4: запас 0.09 |
+1. Название дословно есть в перечне Болашака под кодами 1.1, 1.4, 1.23, 4.16, 4.18 («MSc» в названия перечня не входит).
+2. Вуз есть в списке вузов Болашака.
+3. GPA 3.09 (3.08 расчётный) проходит порог для Казахстана.
+4. Диплом AI Business подходит под требование к предмету.
+5. Старт в сентябре 2027.
+6. Опыт работы не обязателен.
 
-## Рассматриваю сейчас (под вопросом)
+IELTS действующего нет, это отдельное условие: сдать до 31.12.2026. Результат 6.5 при минимуме 6.0 по каждому навыку закрывает все шесть программ.
 
-Проверено 29.11.2026: названия сверены дословно с русским «Перечнем приоритетных специальностей» 2026 года (редакция от 16.10.2026), цены взяты со страниц программ. Здесь только программы, чьё название есть в перечне дословно. Порядок строк идёт по приоритету вузов.
+## Приоритет вузов
 
-| Вуз (выбор) | Специальность | Перечень Болашака | Цена в год | Подать до |
-|---|---|---|---|---|
-| Queen Mary (1) | [MSc Entrepreneurship and Innovation Management](https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/entrepreneurship-and-innovation-management-msc/) | есть: 1.23, 4.16 | £34 650, депозит £2 000 | на странице нет |
-| Liverpool (2) | [MSc Entrepreneurship and Innovation](https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc) | есть: 1.23, 4.16, 4.18 | £31 000 (заочно £15 500) | 23.08.2027 |
-| Royal Holloway (3) | [MSc AI for Business](https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/) | есть: 1.4 | £28 100 | 20.08.2027 |
-| UEA (4) | [MSc Digital Business and AI](https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai) | есть: 1.4, 4.16 | £25 700 (2026/27) | на странице нет |
+1. Queen Mary 2. Liverpool 3. Royal Holloway 4. UEA (решение 29.11.2026). Newcastle и Nottingham добавлены 01.12.2026, мест пока не получили. Heriot-Watt убран 01.12.2026 («herriot watt отпадает из выбора»).
 
-### Требования и сроки
-- QMUL: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0). Служебные данные страницы помечены 2026/27, цену перепроверить.
-- Liverpool: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0). Старт 27.09.2027. Срок 17 сентября 2027 на скриншотах относится к британским заявителям.
-- Royal Holloway: 2:2 в любом предмете (2.67/4.0), IELTS 6.5 (не ниже 6.0). Подать до 27.06 (решение до 16.07) или 30.07 (до 13.08), крайний срок для иностранцев 20.08.2027.
-- UEA: 2:2 в любом предмете, IELTS 6.0 (не ниже 5.5), балла для Казахстана нет. Сентябрь 2027 указан среди стартов, но на той же странице написано, что набор раз в год, в январе. Январь 2027 раньше выпуска, следующий январь 2028.
+## Шесть программ
 
-### Очередь подачи (совет)
-1. Под Болашак: QMUL Entrepreneurship and Innovation Management, Liverpool Entrepreneurship and Innovation, Royal Holloway AI for Business, UEA Digital Business and AI (после подтверждения сентября).
-2. В Heriot-Watt сейчас ничего не выбрано. Из «Записано раньше» там в перечне есть International Business Management (4.16, 4.18). Не переносила, жду решения.
+| Вуз | Программа | Коды | Порог GPA | Цена в год | Подать до | Уровень |
+|---|---|---|---|---|---|---|
+| Queen Mary (QMUL) | MSc Entrepreneurship and Innovation Management | 1.23, 4.16 | 2:2 = 2.67 | £34 650, депозит £2 000 (перепроверить) | на странице нет | Safety |
+| Liverpool | MSc Entrepreneurship and Innovation | 1.23, 4.16, 4.18 | 2.9 | £31 000 | 23.08.2027, старт 27.09.2027 | Safety |
+| Royal Holloway | MSc AI for Business | 1.4 | 2.67 | £28 100 | 27.06 / 30.07 / 20.08.2027 | Safety |
+| UEA | MSc Digital Business and AI | 1.4, 4.16 | 2:2, балл для РК не опубликован | £27 000 (2027/28) | не найден | ждёт ответа вуза |
+| Newcastle | MSc Artificial Intelligence in Business (5549F) | 1.4, 1.23 (только 12.05) | 2:2 = 2.5 | £31 900 | не найден | Safety |
+| Nottingham | MSc Business and Management | 4.16 (только 12.05) | 2:1 = 3.0 | £34 800 | не найден | Match |
 
-## Что известно про совпадение названий (29.11.2026)
-- 27.04.2026 министр науки сказал, что название специальности в приглашении должно полностью совпадать с перечнем и при расхождении отказывают ([zakon.kz](https://www.zakon.kz/obshestvo/6516067-nikto-stipendiyu-prosto-tak-ne-mozhet-dat-sayasat-nurbek-otvetil-na-kritiku-programmy-bolashak.html)).
-- В [Правилах отбора](https://zakon.uchet.kz/rus/docs/P080000573_) (редакция от 20.05.2026) отдельного порядка для несовпавших названий нет. Слова министра от 26.05.2026 о комиссии, которая смотрит учебную программу ([baq.kz](https://rus.baq.kz/narusheniy-ne-bylo-ministr-otvetil-na-kritiku-vokrug-grantov-bolashak-po-ii-320028318/)), были ответом на критику уже выданных стипендий. Раньше я по ним писала, что несовпавшее название ещё не отказ: это слишком оптимистично.
-- По тексту тех же Правил (п. 9) требования родственной специальности бакалавриата и GPA 3.0 названы для категорий из подпунктов 2, 3, 4, 5 и 7 пункта 4. Самостоятельно поступивших (подпункт 1) среди них нет.
-- Редакция перечня от 16.10.2026 прислана мной; редакций новее и перечня на 2027 год поиск 29.11 не нашёл. Страница: https://bolashak.gov.kz/ru/pretendentu/specialnosti. Весной 2027 сверить всё заново.
+Уровни Safety и Match выставлены по опубликованным требованиям, статистики поступления нет.
 
-## Убрано по моей просьбе 29.11.2026
-- Названия нет в перечне Болашака (редакция от 16.10.2026):
-  - Queen Mary: MSc International Marketing and Consumer Psychology (ближайшее Marketing and Consumer Psychology, 4.6).
-  - Liverpool: MSc Business Psychology and Strategic People Management (есть Strategic People Management, 4.9).
-  - UEA: MSc International Business and Innovation (есть International Business: 4.12, 4.16, 4.18).
-  - Heriot-Watt: MSc Business Strategy, Leadership and Change (похожие: Strategy, Change and Leadership 4.9; Business Strategy and Entrepreneurship 4.16).
-- Liverpool: MSc AI for Digital Business. Точного названия в перечне Болашака не было.
-- UEA: MSc Fintech, AI and Data Science. Название в перечне Болашака не проверялось.
-- UEA: MSc Applied AI and Business Analytics. Название в перечне есть (код 1.4).
-- UEA: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
-- Heriot-Watt: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
-- Royal Holloway: MSc Artificial Intelligence. Название в перечне есть (коды 1.3, 1.4, 1.12).
+Страницы программ:
 
-## Убрано с сайта 24.11.2026
-- [UEA MBA](https://www.uea.ac.uk/course/postgraduate/mba-master-of-business-administration): нужен 2:1 и минимум 3 года управленческой, профессиональной или предпринимательской работы; £29 700.
+- QMUL: https://www.qmul.ac.uk/postgraduate/taught/coursefinder/courses/entrepreneurship-and-innovation-management-msc/
+- Liverpool: https://www.liverpool.ac.uk/courses/entrepreneurship-and-innovation-management-msc (заголовок без слова Management)
+- Royal Holloway: https://www.royalholloway.ac.uk/studying-here/postgraduate/business-school/ai-for-business-msc/
+- UEA: https://www.uea.ac.uk/course/postgraduate/msc-digital-business-and-ai/2027-28/sep
+- Newcastle: https://www.ncl.ac.uk/postgraduate/degrees/5549f/
+- Nottingham: https://www.nottingham.ac.uk/pgstudy/course/taught/business-and-management-msc
 
-## Записано раньше (22.11.2026), не подтверждено в новом выборе
-- Queen Mary: MSc Management (4.9, 4.18; £36 950); MSc International Marketing and Business Strategies (4.18; £36 950).
-- UEA: MSc Sustainable Business Management (4.16, 4.18; IELTS 6.0; старт только в январе).
-- Heriot-Watt: MSc International Business Management (4.16, 4.18; £24 952 по ставке 2026/27).
-- Royal Holloway: MSc Business Analytics (1.1; £28 100; до 20.08.2027).
+### Оговорки по вузам
 
-## Контекст решения (24.11.2026)
-Чистый менеджмент без технического навыка не выделит меня на рынке труда, поэтому хочу смотреть варианты с гибридным навыком (AI, аналитика).
+- QMUL: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0).
+- Liverpool: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0), 12 месяцев очно.
+- Royal Holloway: 2:2 в любом предмете, IELTS 6.5 (не ниже 6.0). Раунды 27.06 (ответ 16.07), 30.07 (ответ 13.08), крайний срок 20.08.2027.
+- UEA: 2:2 в любом предмете (тем, кто уже учил бизнес, проверить модули), IELTS 6.0 (не ниже 5.5). Порог GPA зависит от курса и вуза выпускника, спрашивать на admissions@uea.ac.uk. Если Сауле не захочет держать программу без порога, убрать по её слову.
+- Newcastle: 2:2 Honours (для РК 2.5 из 4.0), предмет не указан, IELTS 6.5 (не ниже 6.0). Название перепроверить по редакции перечня от 16.10.
+- Nottingham: 2:1 по бизнесу, экономике или менеджменту (AI Business засчитан как бизнес), запас 0.08–0.09, с части университетов просят выше. IELTS 6.5 (не ниже 6.0 по каждому навыку). AI в модулях нет. Название перепроверить по редакции от 16.10.
+
+### Очередь подачи (совет Claude)
+
+QMUL, Liverpool, Royal Holloway, Newcastle, Nottingham; UEA после ответа о пороге.
+
+## Болашак: совпадение названий (проверено 29.11.2026)
+
+- 27.04.2026 министр науки сказал, что название в приглашении должно полностью совпадать с перечнем; при расхождении отказывают.
+- В Правилах отбора (редакция от 20.05.2026) отдельного порядка для несовпавших названий нет.
+- Последняя найденная редакция перечня: 16.10.2026. Весной 2027 сверить заново: https://bolashak.gov.kz/ru/pretendentu/specialnosti
+- Все шесть вузов есть в списке вузов Болашака 2024–2026.
+
+## Запасные варианты финансирования
+
+Подробности и источники: [12-scholarships-uk.md](12-scholarships-uk.md). Основной путь остаётся Болашак.
+
+| Название | Что покрывает | Срок | Статус для Сауле |
+|---|---|---|---|
+| Chevening | обучение, проживание, перелёт | набор 2027/28 закрыт | не на 2027: нужны 2800 часов работы после бакалавриата; по моему расчёту самое раннее подача осенью 2029 |
+| Sekforde House Trust (QMUL) | пять по £25 000 и одна £31 000 | цикл 2026-27 закрыт 30.05.2026; 2027-28 не найден | ждёт нового набора, Reach; эссе только её собственное |
+| Liverpool Early Deposit Payment Award | скидка £2 000 | депозит до 11.06.2027 | условия проверить: под Болашак, скорее всего, не сработает |
+| Newcastle Vice-Chancellor's International Scholarship | £8 000 | депозит до 02.08.2027 | исключает полностью спонсируемых |
+| UEA International Postgraduate Merit Scholarship | £8 000 (2:1+) / £7 000 (2:2) | после оффера | не для тех, чьё обучение оплачивает государство |
+
+## Убрано из выбора
+
+- 01.12.2026: Heriot-Watt MSc International Business Management (4.16, 4.18). Не добавлены Nottingham MSc International Business (нужен 2:1 по небизнес-дисциплине) и Nottingham MSc Entrepreneurship, Innovation and Management (в перечне только под 1.16).
+- 29.11.2026, названия нет в перечне: QMUL MSc International Marketing and Consumer Psychology; Liverpool MSc Business Psychology and Strategic People Management; UEA MSc International Business and Innovation; Heriot-Watt MSc Business Strategy, Leadership and Change; Liverpool MSc AI for Digital Business; UEA MSc Fintech, AI and Data Science.
+- 24.11.2026: UEA MBA (нужен 2:1 и минимум 3 года работы).
+
+## Что сделать
+
+1. Забронировать IELTS до 31.12.2026.
+2. Ответ UEA по порогу GPA (admissions@uea.ac.uk).
+3. Спросить ЦМП (info@bolashak.gov.kz), совместимы ли Болашак с Sekforde и с Early Deposit, и можно ли Chevening после отработки.
